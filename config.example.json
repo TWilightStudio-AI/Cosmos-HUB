@@ -1,0 +1,14 @@
+{
+  "machine": "workstation-alpha",
+  "db_path": "data/cosmoshub.db",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "allowed_hosts": [],
+  "allowed_nets": [],
+  "vault_path": "path/to/your/obsidian-vault",
+  "backup_dir": "path/to/backups",
+  "disks": [
+    {"id": "media", "label": "Media disk", "root": "path/to/media", "online": true},
+    {"id": "cold-a", "label": "cold-archive-bay-A", "machine": "cold-archive-bay-A", "root": "", "online": false}
+  ]
+}

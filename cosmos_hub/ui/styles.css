@@ -1,0 +1,18 @@
+:root { color-scheme: dark; --bg: #101827; --card: #1b2536; --fg: #e8edf5; --dim: #93a1b8; --accent: #7dd3fc; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+header { position: sticky; top: 0; padding: 16px; background: var(--bg); }
+h1 { margin: 0 0 8px; font-size: 20px; }
+form { display: flex; gap: 8px; }
+input, select, button { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid #33415c; background: var(--card); color: var(--fg); }
+input { flex: 1; min-width: 0; }
+#status { color: var(--dim); margin: 8px 0 0; }
+main { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); padding: 16px; }
+.card { background: var(--card); border-radius: 14px; padding: 14px; overflow-wrap: anywhere; }
+.card.offline { opacity: .75; border: 1px dashed #52607a; }
+.card img { width: 100%; height: 160px; object-fit: cover; border-radius: 8px; }
+.card h2 { font-size: 15px; margin: 6px 0; }
+.card p { margin: 4px 0; }
+.where, .snippet { color: var(--dim); font-size: 13px; }
+.blocked { color: #fca5a5; }
+a { color: var(--accent); }

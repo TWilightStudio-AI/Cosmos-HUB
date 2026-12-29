@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmos-hub"
+version = "0.1.0"
+description = "Millisecond search across online and offline disks, with read-only Obsidian and search MCP servers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "TWilight Studio" }]
+dependencies = []
+
+[project.optional-dependencies]
+thumbs = ["Pillow>=10"]
+test = ["pytest>=8", "Pillow>=10"]
+
+[project.scripts]
+cosmos-hub = "cosmos_hub.cli:main"
+cosmoshub = "cosmos_hub.cli:main"
+
+[tool.setuptools]
+packages = ["cosmos_hub"]
+
+[tool.setuptools.package-data]
+cosmos_hub = ["ui/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
