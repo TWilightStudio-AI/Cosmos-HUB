@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cosmos-hub"
-version = "0.1.0"
-description = "Millisecond search across online and offline disks, with read-only Obsidian and search MCP servers."
+version = "0.1.1"
+description = "An Obsidian knowledge base plus millisecond search across online and offline disks, with read-only MCP servers."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

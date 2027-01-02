@@ -41,7 +41,7 @@ class Server:
         if method == "initialize":
             return {
                 "protocolVersion": "2024-11-05", "capabilities": {"tools": {"listChanged": False}},
-                "serverInfo": {"name": self.name, "version": "0.1.0"}, "instructions": self.instructions,
+                "serverInfo": {"name": self.name, "version": "0.1.1"}, "instructions": self.instructions,
             }
         if method == "ping":
             return {}

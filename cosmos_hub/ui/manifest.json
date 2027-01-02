@@ -1,3 +1,3 @@
-{"name": "Cosmos-HUB", "short_name": "Cosmos-HUB", "start_url": "/", "display": "standalone",
+{"name": "Obsidian-Cosmos-HUB", "short_name": "Cosmos-HUB", "start_url": "/", "display": "standalone",
  "background_color": "#101827", "theme_color": "#101827",
  "icons": [{"src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
